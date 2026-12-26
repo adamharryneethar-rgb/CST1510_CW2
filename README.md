@@ -29,11 +29,9 @@ Open PowerShell in the project folder or move to it first.
 
 ~~~powershell
 
-cd "C:\Users\adamh\OneDrive\Documents\CST1510_CW2-main"
-
-python -m venv.venv
-
-..\.Venv\scripts\python.exe -m pip install -r requirements.txt
+cd "C:\path\to\CST1510_CW2-main"
+python -m venv .venv
+& .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 
 ~~~
 
